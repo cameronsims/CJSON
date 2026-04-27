@@ -1,0 +1,19 @@
+{
+    "array": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "j.doe@gmail.com"
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "email": "j.smith@hotmail.com"
+        },
+        {
+            "id": 3,
+            "name": "Jane Smith",
+            "email": null
+        }
+    ]
+}
